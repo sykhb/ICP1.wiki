@@ -9,4 +9,4 @@ To perform the ICP1, we need to install the web storm IDE and Github desktop app
 * Add a READMe.md file to the new branch and perform a pull request to the branch created.
 * Perform fetch to the remote Github from the local machine.
 * To perform fork of any existing repository, click on the fork in the existing repository, we can see the repository appear on the dashboard of Github.
-* 
+* The folders and changes made are visible on the repository.
