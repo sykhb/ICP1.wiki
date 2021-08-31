@@ -7,6 +7,7 @@ To perform the ICP1, we need to install the web storm IDE and Github desktop app
 * Edit the README.md which explains the repository ICP1.
 * To create the branch, click on the default branch and type a unique name for the branch and select create a branch.
 * Add a READMe.md file to the new branch and perform a pull request to the branch created.
+* To create a new issue, click on the Issues tab and add a new issue and provide details about the issue to be added to the repository.
 * Perform fetch to the remote Github from the local machine.
 * To perform fork of any existing repository, click on the fork in the existing repository, we can see the repository appear on the dashboard of Github.
 * The folders and changes made are visible on the repository.
